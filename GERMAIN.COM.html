@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="rw">
+<head>
+  <meta charset="UTF-8">
+  <title>Amatangazo y'Ikigo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Amatangazo y'Ikigo</h1>
+
+    <!-- LOGIN FORM -->
+    <div id="loginForm">
+      <h2>Injira nk'ubuyobozi</h2>
+      <input type="text" id="loginUsername" placeholder="Izina ukoresha (admin)">
+      <input type="password" id="loginPassword" placeholder="Ijambo banga">
+      <button onclick="login()">Injira</button>
+    </div>
+
+    <!-- LOGOUT BUTTON -->
+    <div id="logoutSection" style="display: none;">
+      <p><strong>Winjiyemo nk'ubuyobozi</strong></p>
+      <button onclick="logout()">Sohoka</button>
+    </div>
+
+    <!-- ANNOUNCEMENT FORM -->
+    <div class="form" id="announcementForm" style="display: none;">
+      <h2>Shyiraho Itangazo Rishya (Ubuyobozi)</h2>
+      <input type="text" id="title" placeholder="Umutwe w'itangazo">
+      <textarea id="content" placeholder="Andika itangazo hano..."></textarea>
+      <button onclick="addAnnouncement()">Ohereza</button>
+    </div>
+
+    <hr>
+
+    <!-- AMATANGAZO -->
+    <div class="announcements">
+      <h2>Amatangazo Yose</h2>
+      <ul id="announcementList">
+        <!-- Haza amatangazo hano -->
+      </ul>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

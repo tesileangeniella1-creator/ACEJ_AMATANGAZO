@@ -1,0 +1,23 @@
+input[type="password"] {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+body {
+  background: linear-gradient(to bottom, purple, green);
+ background: linear-gradient(to right, purple, green);\
+ background: linear-gradient(to right, purple 50%, green 50%);
+background-color: purple;
+  background-image: url('A.jpg');
+  background-repeat: no-repeat;
+  background-position: top right;
+  background-size: 100px;
+}
+
+ 
+
+ 
+
